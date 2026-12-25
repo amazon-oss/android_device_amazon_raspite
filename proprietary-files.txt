@@ -2,8 +2,7 @@
 
 # Audio
 vendor/firmware/aw87xxx_acf.bin
-vendor/lib/hw/audio.primary.mt8169.so
-vendor/lib/hw/fireos.hardware.audio@6.0-impl.so
+vendor/lib/hw/audio.primary.mt8169.so:vendor/lib/hw/audio.primary_amazon.mt8169.so;FIX_SONAME
 vendor/lib/hw/fireos.hardware.audiosignalprocessor@1.0-impl.so
 vendor/lib/hw/fireos.hardware.audiosignalprocessor@1.1-impl.so
 vendor/lib/libasp.so

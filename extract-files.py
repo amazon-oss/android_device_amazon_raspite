@@ -34,16 +34,11 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/bin/hw/camerahalserver': blob_fixup()
         .remove_needed('libudf.so')
         .add_needed('libaemgr_shim.so'),
-    ('vendor/lib/hw/audio.primary.mt8169.so', 'vendor/lib/libasp.so',
+    ('vendor/lib/hw/audio.primary_amazon.mt8169.so', 'vendor/lib/libasp.so',
      'vendor/lib/libaudioprimarydevicehalifclient.so'): blob_fixup()
         .replace_needed('android.hardware.audio.common-util.so', 'android.hardware.audio.common-util-v30.so')
         .replace_needed('android.hardware.audio.common@6.0-util.so', 'android.hardware.audio.common@6.0-util-v30.so')
         .replace_needed('libmedia_helper.so', 'libmedia_helper-v30.so'),
-    'vendor/lib/hw/fireos.hardware.audio@6.0-impl.so': blob_fixup()
-        .replace_needed('android.hardware.audio.common-util.so', 'android.hardware.audio.common-util-v30.so')
-        .replace_needed('android.hardware.audio.common@6.0-util.so', 'android.hardware.audio.common@6.0-util-v30.so')
-        .replace_needed('libmedia_helper.so', 'libmedia_helper-v30.so')
-        .replace_needed('libutils.so', 'libutils-v32.so'),
     'vendor/lib/libMtkOmxVenc.so': blob_fixup()
         .replace_needed('libui.so', 'libui-v30.so'),
     'vendor/lib/libwvhidl.so': blob_fixup()
